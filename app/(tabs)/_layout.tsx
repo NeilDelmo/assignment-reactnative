@@ -11,11 +11,18 @@ export default function TabLayout() {
 
   return (
     <Tabs
-      screenOptions={{
-        tabBarActiveTintColor: Colors[colorScheme ?? 'light'].tint,
-        headerShown: false,
-        tabBarButton: HapticTab,
-      }}>
+ screenOptions={{
+  tabBarActiveTintColor: Colors[colorScheme ?? 'light'].tint,
+  headerShown: false,
+  tabBarButton: HapticTab,
+  tabBarStyle: {
+    backgroundColor: '#4A0E17',
+    borderTopColor: 'rgba(255, 255, 255, 0.12)',
+    borderTopWidth: 1,
+    elevation: 0,
+    position: 'absolute',
+  },
+}}>
       <Tabs.Screen
         name="index"
         options={{
